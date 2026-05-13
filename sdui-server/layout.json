@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "root": {
+    "type": "column",
+    "padding": 20,
+    "spacing": 16,
+    "children": [
+      {
+        "type": "row",
+        "spacing": 12,
+        "alignment": "start",
+        "children": [
+          { "type": "badge", "label": "TRENDING", "tone": "danger" },
+          { "type": "text", "value": "Today, May 8", "variant": "labelMd", "color": "tertiary" }
+        ]
+      },
+      { "type": "text", "value": "Most read this week", "variant": "displaySm", "color": "primary" },
+      { "type": "spacer", "size": 4 },
+
+      {
+        "type": "card",
+        "padding": 16,
+        "spacing": 12,
+        "children": [
+          {
+            "type": "row",
+            "spacing": 12,
+            "alignment": "start",
+            "children": [
+              { "type": "badge", "label": "1", "tone": "accent" },
+              { "type": "text", "value": "Server-driven UI without losing native craft", "variant": "titleMd", "color": "primary" }
+            ]
+          },
+          { "type": "text", "value": "Render JSON to native components — get hot reload + remote control without sacrificing motion, haptics, and platform feel.", "variant": "bodyMd", "color": "secondary" },
+          { "type": "row", "spacing": 12, "alignment": "start", "children": [
+            { "type": "text", "value": "12 min", "variant": "labelSm", "color": "tertiary" },
+            { "type": "text", "value": "·", "variant": "labelSm", "color": "tertiary" },
+            { "type": "text", "value": "4.2k reads", "variant": "labelSm", "color": "tertiary" }
+          ]}
+        ]
+      },
+
+      {
+        "type": "card",
+        "padding": 16,
+        "spacing": 12,
+        "children": [
+          {
+            "type": "row",
+            "spacing": 12,
+            "alignment": "start",
+            "children": [
+              { "type": "badge", "label": "2", "tone": "accent" },
+              { "type": "text", "value": "Why design tokens beat hardcoded values", "variant": "titleMd", "color": "primary" }
+            ]
+          },
+          { "type": "text", "value": "Tokens act as a contract between design and code. They turn 'change the brand colour' from a week to a one-line edit.", "variant": "bodyMd", "color": "secondary" }
+        ]
+      },
+
+      {
+        "type": "card",
+        "padding": 16,
+        "spacing": 12,
+        "children": [
+          {
+            "type": "row",
+            "spacing": 12,
+            "alignment": "start",
+            "children": [
+              { "type": "badge", "label": "3", "tone": "accent" },
+              { "type": "text", "value": "Specs first, code second", "variant": "titleMd", "color": "primary" }
+            ]
+          },
+          { "type": "text", "value": "How writing the contract before the implementation cuts review cycles in half.", "variant": "bodyMd", "color": "secondary" }
+        ]
+      },
+
+      {
+        "type": "card",
+        "padding": 16,
+        "spacing": 12,
+        "children": [
+          {
+            "type": "row",
+            "spacing": 12,
+            "alignment": "start",
+            "children": [
+              { "type": "badge", "label": "4", "tone": "accent" },
+              { "type": "text", "value": "Adaptive layouts on a single source", "variant": "titleMd", "color": "primary" }
+            ]
+          },
+          { "type": "text", "value": "ListDetailPaneScaffold and NavigationSplitView from the same JSON — phones push, tablets two-pane.", "variant": "bodyMd", "color": "secondary" }
+        ]
+      },
+
+      { "type": "divider" },
+      {
+        "type": "button",
+        "label": "Browse by tag",
+        "variant": "outlined",
+        "size": "md",
+        "fullWidth": true,
+        "action": { "kind": "log", "id": "feed.b.tags" }
+      }
+    ]
+  }
+}

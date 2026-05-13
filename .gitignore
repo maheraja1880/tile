@@ -1,0 +1,43 @@
+# Node / Style Dictionary
+node_modules/
+design-system/build/
+.npm/
+*.log
+
+# Android
+.gradle/
+android-catalogue/build/
+android-catalogue/**/build/
+android-catalogue/local.properties
+android-catalogue/.idea/
+android-catalogue/captures/
+android-catalogue/.cxx/
+android-catalogue/app/release/
+android-catalogue/.kotlin/
+*.iml
+*.hprof
+
+# iOS / Swift
+ios-catalogue/.build/
+ios-catalogue/.swiftpm/
+ios-catalogue/build/
+ios-catalogue/DerivedData/
+ios-catalogue/**/xcuserdata/
+ios-catalogue/**/*.xcworkspace/xcuserdata/
+ios-catalogue/Pods/
+*.xcuserstate
+
+# Xcodegen-generated — regenerate via `xcodegen generate`
+ios-catalogue/Prisma.xcodeproj/
+ios-catalogue/App/Generated/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Reference repos (cloned for grep/study, not part of this project)
+references/
